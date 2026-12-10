@@ -1,0 +1,1006 @@
+Order_ID,Customer_ID,Product,Category,Quantity,Unit_Price,Discount,Region,Payment_Mode,Order_Date
+1001,203,Laptop,Electronics,1,500,100.0,South,Cash,2025-10-01
+1002,280,Keyboard,Electronics,3,50000,0.0,West,Net Banking,2025-02-11
+1003,193,Headphones,Accessories,5,50000,100.0,West,Cash,2025-07-31
+1004,115,Mobile,Accessories,1,50000,1000.0,East,Net Banking,2025-04-11
+1005,207,Laptop,Accessories,4,50000,200.0,West,Cash,2025-02-14
+1006,172,Mouse,Accessories,3,2000,200.0,South,UPI,2025-03-23
+1007,289,Monitor,Electronics,4,20000,1000.0,South,Net Banking,2025-01-17
+1008,121,Keyboard,Electronics,1,12000,200.0,East,Net Banking,2025-03-14
+1009,203,Mobile,Electronics,4,2000,500.0,South,Net Banking,2025-01-14
+1010,222,Mobile,Accessories,4,2000,100.0,West,Net Banking,2025-06-06
+1011,175,Headphones,Electronics,1,500,,North,UPI,2025-08-11
+1012,188,Headphones,Electronics,5,500,,West,Net Banking,2025-05-12
+1013,217,Mouse,Accessories,4,20000,,North,Card,2025-12-04
+1014,200,Monitor,Accessories,4,12000,,East,UPI,2025-02-16
+1015,204,Mouse,Electronics,5,500,,North,Card,2025-04-17
+1016,252,Laptop,Electronics,4,20000,,South,Net Banking,2025-04-18
+1017,231,Laptop,Electronics,4,20000,,West,Cash,2025-09-22
+1018,250,Mouse,Electronics,4,15000,,North,Card,2025-07-24
+1019,153,Monitor,Electronics,2,12000,,West,Net Banking,2025-03-20
+1020,102,Mouse,Electronics,5,500,,East,Card,2025-06-04
+1021,188,Monitor,Accessories,4,12000,200.0,East,Net Banking,2025-09-28
+1022,258,Monitor,Accessories,5,2000,0.0,South,Net Banking,2025-09-04
+1023,138,Tablet,Accessories,3,2000,100.0,East,Net Banking,2025-01-19
+1024,230,Keyboard,Electronics,3,12000,500.0,North,Cash,2025-12-12
+1025,292,Monitor,Accessories,4,15000,0.0,East,Card,2025-01-26
+1026,288,Headphones,Electronics,5,15000,1000.0,South,UPI,2025-08-05
+1027,121,Monitor,Electronics,5,12000,100.0,West,UPI,2025-06-03
+1028,261,Monitor,Accessories,5,500,0.0,West,UPI,2025-06-03
+1029,158,Monitor,Electronics,2,1500,100.0,East,UPI,2025-06-23
+1030,122,Tablet,Electronics,3,15000,100.0,North,Net Banking,2025-04-02
+1031,189,Tablet,Accessories,5,50000,200.0,,Card,2025-12-04
+1032,149,Laptop,Accessories,5,2000,100.0,,Card,2025-06-30
+1033,159,Tablet,Accessories,2,12000,200.0,,Cash,2025-05-11
+1034,270,Headphones,Electronics,2,50000,500.0,,Card,2025-10-25
+1035,288,Headphones,Accessories,5,12000,200.0,,Card,2025-10-02
+1036,115,Tablet,Accessories,1,20000,1000.0,,Card,2025-09-30
+1037,290,Mouse,Electronics,5,2000,0.0,,Cash,2025-03-17
+1038,290,Keyboard,Accessories,5,2000,500.0,,UPI,2025-06-26
+1039,275,Tablet,Accessories,2,15000,500.0,,Card,2025-07-03
+1040,290,Monitor,Accessories,2,15000,1000.0,,Cash,2025-11-15
+1041,151,Mobile,Electronics,5,50000,200.0,East,Cash,2025-05-11
+1042,208,Keyboard,Electronics,5,20000,0.0,South,Net Banking,2025-12-29
+1043,155,Keyboard,Electronics,5,12000,200.0,East,Cash,2025-02-18
+1044,164,Headphones,Electronics,2,20000,100.0,West,UPI,2025-02-24
+1045,231,Keyboard,Accessories,5,2000,200.0,West,Card,2025-06-03
+1046,151,Tablet,Electronics,5,50000,500.0,East,Cash,2025-12-21
+1047,235,Monitor,Electronics,4,1500,0.0,North,UPI,2025-07-19
+1048,121,Monitor,Accessories,1,50000,200.0,South,Cash,2025-11-04
+1049,173,Laptop,Accessories,3,500,0.0,West,Cash,2025-12-22
+1050,267,Monitor,Accessories,1,50000,0.0,North,Cash,2025-04-28
+1051,118,Monitor,Electronics,4,20000,100.0,South,Cash,2025-09-20
+1052,232,Headphones,Electronics,3,500,100.0,West,Cash,2025-02-15
+1053,189,Monitor,Electronics,5,500,500.0,West,UPI,2025-10-29
+1054,160,Laptop,Accessories,4,500,1000.0,East,Card,2025-12-22
+1055,114,Mobile,Accessories,5,1500,0.0,South,Card,2025-07-08
+1056,109,Tablet,Electronics,2,50000,1000.0,North,Card,2025-11-06
+1057,190,Headphones,Accessories,4,20000,500.0,North,Card,2025-11-14
+1058,153,Mobile,Accessories,2,50000,0.0,North,UPI,2025-05-09
+1059,230,Headphones,Accessories,4,1500,0.0,South,Net Banking,2025-02-18
+1060,184,Mouse,Electronics,4,2000,1000.0,North,Net Banking,2025-01-25
+1061,192,Keyboard,Accessories,2,15000,200.0,North,UPI,2025-09-23
+1062,211,Mouse,Accessories,3,20000,100.0,North,UPI,2025-04-28
+1063,288,Monitor,Electronics,1,20000,200.0,East,Cash,2025-05-24
+1064,299,Mobile,Electronics,5,50000,1000.0,East,Cash,2025-07-19
+1065,272,Monitor,Accessories,4,15000,100.0,South,Cash,2025-06-06
+1066,108,Keyboard,Accessories,5,12000,200.0,South,Card,2025-12-14
+1067,275,Headphones,Electronics,2,12000,100.0,North,Cash,2025-05-14
+1068,135,Keyboard,Electronics,5,1500,0.0,East,Net Banking,2025-05-28
+1069,181,Laptop,Accessories,2,12000,200.0,West,Card,2025-12-02
+1070,264,Keyboard,Accessories,5,20000,100.0,West,Cash,2025-03-12
+1071,150,Laptop,Accessories,1,12000,100.0,North,Card,2025-08-21
+1072,204,Keyboard,Accessories,1,2000,100.0,North,Net Banking,2025-11-30
+1073,232,Tablet,Electronics,1,2000,200.0,East,Cash,2025-10-26
+1074,102,Laptop,Accessories,1,2000,500.0,East,Net Banking,2025-06-03
+1075,234,Mobile,Accessories,1,12000,200.0,East,Net Banking,2025-03-31
+1076,154,Monitor,Electronics,1,1500,1000.0,South,Net Banking,2025-11-30
+1077,206,Monitor,Accessories,2,500,200.0,South,Cash,2025-07-18
+1078,104,Mouse,Electronics,4,500,100.0,North,UPI,2025-06-10
+1079,154,Monitor,Accessories,5,15000,0.0,South,Cash,2025-01-26
+1080,291,Headphones,Accessories,1,500,200.0,East,Net Banking,2025-05-01
+1081,246,Tablet,Electronics,2,500,200.0,East,Cash,2025-10-28
+1082,144,Keyboard,Electronics,2,2000,100.0,South,Net Banking,2025-07-31
+1083,262,Mouse,Accessories,2,2000,0.0,West,UPI,2025-03-04
+1084,290,Headphones,Accessories,4,12000,0.0,North,Card,2025-03-09
+1085,114,Headphones,Accessories,5,15000,1000.0,West,UPI,2025-09-10
+1086,195,Laptop,Electronics,4,50000,200.0,North,UPI,2025-01-02
+1087,148,Monitor,Accessories,3,20000,0.0,West,Card,2025-04-18
+1088,115,Mobile,Electronics,2,15000,0.0,South,Cash,2025-10-13
+1089,300,Mobile,Electronics,3,15000,500.0,North,Card,2025-02-18
+1090,290,Mouse,Accessories,1,1500,500.0,North,Cash,2025-05-20
+1091,140,Tablet,Electronics,1,12000,0.0,North,Cash,2025-08-06
+1092,182,Mobile,Accessories,4,1500,1000.0,East,Net Banking,2025-02-13
+1093,211,Keyboard,Accessories,5,15000,0.0,East,Net Banking,2025-09-26
+1094,153,Mobile,Accessories,3,15000,100.0,West,Card,2025-03-19
+1095,124,Mouse,Accessories,5,15000,200.0,South,UPI,2025-08-04
+1096,254,Mobile,Accessories,4,500,1000.0,East,Card,2025-04-08
+1097,288,Keyboard,Electronics,1,20000,100.0,North,Cash,2025-08-24
+1098,224,Laptop,Electronics,5,20000,1000.0,East,Net Banking,2025-10-09
+1099,141,Tablet,Accessories,5,1500,100.0,South,Card,2025-05-29
+1100,257,Mouse,Accessories,1,15000,200.0,East,Card,2025-10-31
+1101,115,Laptop,Electronics,3,20000,200.0,North,Net Banking,2025-03-07
+1102,145,Laptop,Electronics,1,2000,500.0,West,Net Banking,2025-08-22
+1103,165,Laptop,Electronics,5,20000,100.0,North,Net Banking,2025-03-28
+1104,189,Headphones,Electronics,3,12000,500.0,South,Cash,2025-03-20
+1105,171,Tablet,Accessories,3,12000,100.0,West,Net Banking,2025-07-24
+1106,109,Monitor,Accessories,1,20000,500.0,East,UPI,2025-10-06
+1107,188,Tablet,Electronics,5,2000,200.0,East,Card,2025-12-03
+1108,229,Headphones,Accessories,4,12000,1000.0,East,Net Banking,2025-09-11
+1109,236,Monitor,Electronics,5,500,500.0,West,Net Banking,2025-10-31
+1110,163,Tablet,Accessories,2,20000,100.0,North,Cash,2025-05-10
+1111,239,Laptop,Electronics,4,500,100.0,West,Cash,2025-03-25
+1112,181,Mouse,Accessories,3,20000,200.0,West,Card,2025-10-03
+1113,236,Monitor,Electronics,4,50000,100.0,South,UPI,2025-07-06
+1114,263,Keyboard,Electronics,3,50000,0.0,West,Card,2025-02-15
+1115,263,Keyboard,Accessories,3,50000,1000.0,East,Net Banking,2025-07-02
+1116,133,Mobile,Electronics,4,12000,500.0,North,UPI,2025-09-25
+1117,223,Monitor,Accessories,3,500,1000.0,North,UPI,2025-10-23
+1118,105,Mouse,Accessories,3,500,200.0,North,UPI,2025-11-18
+1119,141,Headphones,Electronics,2,500,500.0,East,UPI,2025-04-10
+1120,128,Laptop,Accessories,5,2000,500.0,East,Card,2025-03-19
+1121,235,Mobile,Accessories,5,500,0.0,East,Cash,2025-09-29
+1122,172,Keyboard,Accessories,2,2000,200.0,East,Cash,2025-12-05
+1123,112,Headphones,Accessories,4,50000,100.0,East,Net Banking,2025-06-11
+1124,262,Headphones,Accessories,1,50000,0.0,West,Cash,2025-02-13
+1125,133,Laptop,Electronics,1,12000,0.0,East,Cash,2025-08-26
+1126,148,Monitor,Accessories,1,20000,1000.0,East,Cash,2025-05-14
+1127,251,Keyboard,Accessories,2,50000,1000.0,East,Cash,2025-07-11
+1128,162,Mouse,Accessories,2,20000,1000.0,East,Net Banking,2025-12-22
+1129,137,Headphones,Accessories,3,20000,0.0,North,Card,2025-10-05
+1130,199,Laptop,Accessories,1,12000,100.0,East,UPI,2025-01-18
+1131,272,Mouse,Electronics,4,15000,500.0,West,Cash,2025-01-12
+1132,204,Monitor,Accessories,4,15000,1000.0,West,Card,2025-06-29
+1133,135,Keyboard,Electronics,1,1500,100.0,West,Cash,2025-05-03
+1134,293,Monitor,Electronics,1,12000,200.0,South,Cash,2025-09-03
+1135,201,Headphones,Electronics,1,1500,1000.0,North,UPI,2025-08-10
+1136,275,Mouse,Electronics,2,1500,500.0,East,UPI,2025-02-20
+1137,231,Mouse,Accessories,2,15000,200.0,South,UPI,2025-03-12
+1138,101,Mouse,Electronics,2,12000,200.0,East,Cash,2025-02-17
+1139,105,Headphones,Electronics,5,15000,500.0,South,Cash,2025-01-19
+1140,242,Headphones,Accessories,4,1500,1000.0,South,Cash,2025-09-19
+1141,203,Monitor,Accessories,4,12000,0.0,West,UPI,2025-03-25
+1142,127,Mobile,Accessories,3,1500,500.0,West,Net Banking,2025-06-04
+1143,237,Monitor,Electronics,2,500,500.0,South,Card,2025-02-22
+1144,115,Keyboard,Accessories,5,20000,500.0,West,Net Banking,2025-04-17
+1145,190,Laptop,Accessories,5,12000,200.0,South,Cash,2025-12-23
+1146,142,Mouse,Electronics,4,12000,100.0,North,Cash,2025-10-31
+1147,224,Mobile,Accessories,2,20000,0.0,West,Net Banking,2025-05-15
+1148,279,Laptop,Accessories,3,1500,1000.0,West,Cash,2025-03-10
+1149,163,Mobile,Accessories,2,500,1000.0,West,Card,2025-01-11
+1150,196,Tablet,Accessories,1,2000,100.0,North,Cash,2025-05-23
+1151,152,Monitor,Electronics,2,20000,500.0,South,Card,2025-07-11
+1152,196,Headphones,Accessories,1,15000,0.0,East,Net Banking,2025-03-10
+1153,232,Mouse,Accessories,1,1500,1000.0,West,Net Banking,2025-01-23
+1154,251,Monitor,Electronics,3,20000,1000.0,South,Cash,2025-06-30
+1155,243,Laptop,Accessories,4,20000,500.0,North,Card,2025-10-20
+1156,271,Tablet,Electronics,2,12000,100.0,East,Cash,2025-01-09
+1157,129,Tablet,Accessories,1,15000,0.0,West,UPI,2025-09-28
+1158,136,Tablet,Electronics,2,15000,100.0,North,UPI,2025-04-03
+1159,113,Laptop,Electronics,4,15000,100.0,North,UPI,2025-01-17
+1160,260,Laptop,Electronics,4,20000,0.0,East,UPI,2025-06-03
+1161,171,Laptop,Electronics,5,2000,0.0,South,Cash,2025-11-24
+1162,287,Laptop,Accessories,4,50000,1000.0,West,UPI,2025-05-29
+1163,186,Tablet,Electronics,3,1500,1000.0,West,Card,2025-09-24
+1164,128,Tablet,Accessories,1,50000,0.0,South,Net Banking,2025-11-24
+1165,166,Mobile,Electronics,5,20000,200.0,South,Net Banking,2025-04-16
+1166,270,Monitor,Electronics,3,50000,1000.0,South,UPI,2025-02-04
+1167,145,Mouse,Electronics,2,20000,200.0,East,UPI,2025-04-29
+1168,162,Headphones,Accessories,1,50000,0.0,East,UPI,2025-01-14
+1169,285,Tablet,Electronics,4,15000,1000.0,West,Cash,2025-01-14
+1170,234,Headphones,Accessories,1,500,100.0,East,Net Banking,2025-09-23
+1171,128,Monitor,Accessories,2,15000,0.0,North,UPI,2025-05-20
+1172,128,Monitor,Accessories,5,15000,500.0,West,Card,2025-10-21
+1173,208,Headphones,Accessories,5,12000,200.0,East,UPI,2025-12-30
+1174,144,Tablet,Accessories,5,12000,0.0,South,Net Banking,2025-04-29
+1175,184,Headphones,Accessories,4,50000,0.0,North,UPI,2025-08-26
+1176,130,Mobile,Accessories,3,20000,1000.0,South,Net Banking,2025-02-03
+1177,290,Keyboard,Accessories,3,15000,1000.0,West,UPI,2025-06-18
+1178,175,Tablet,Accessories,1,50000,1000.0,South,Card,2025-01-10
+1179,228,Tablet,Electronics,4,12000,500.0,East,UPI,2025-05-02
+1180,192,Mouse,Electronics,5,500,1000.0,East,Card,2025-05-25
+1181,290,Laptop,Electronics,5,1500,0.0,West,Card,2025-08-11
+1182,229,Keyboard,Electronics,2,50000,1000.0,South,UPI,2025-09-14
+1183,221,Monitor,Electronics,2,500,100.0,West,Card,2025-09-25
+1184,127,Tablet,Accessories,5,1500,1000.0,South,Cash,2025-12-25
+1185,290,Headphones,Accessories,5,2000,500.0,North,UPI,2025-01-04
+1186,221,Keyboard,Accessories,4,50000,100.0,East,UPI,2025-12-20
+1187,216,Mouse,Accessories,3,50000,0.0,West,Card,2025-04-16
+1188,103,Monitor,Accessories,2,2000,0.0,North,Card,2025-03-26
+1189,203,Laptop,Accessories,3,2000,200.0,North,UPI,2025-08-02
+1190,298,Laptop,Accessories,4,50000,100.0,West,Cash,2025-05-01
+1191,300,Mouse,Electronics,5,2000,200.0,West,Card,2025-05-12
+1192,255,Mouse,Electronics,3,15000,100.0,North,Card,2025-12-04
+1193,237,Headphones,Electronics,5,1500,100.0,South,Net Banking,2025-07-16
+1194,162,Tablet,Electronics,5,1500,500.0,North,Cash,2025-01-19
+1195,265,Laptop,Accessories,1,1500,200.0,West,Cash,2025-05-10
+1196,151,Monitor,Accessories,3,15000,500.0,North,UPI,2025-01-12
+1197,272,Keyboard,Accessories,3,20000,100.0,South,Cash,2025-03-22
+1198,252,Monitor,Electronics,5,2000,0.0,East,UPI,2025-11-26
+1199,159,Mobile,Accessories,4,500,100.0,East,Net Banking,2025-12-20
+1200,218,Mobile,Accessories,1,2000,500.0,North,Cash,2025-09-19
+1201,260,Mouse,Accessories,5,50000,200.0,South,Card,2025-05-05
+1202,196,Headphones,Electronics,2,12000,200.0,East,Net Banking,2025-11-03
+1203,280,Mobile,Accessories,2,1500,500.0,North,UPI,2025-09-24
+1204,213,Laptop,Electronics,1,2000,200.0,North,Net Banking,2025-05-20
+1205,162,Monitor,Electronics,4,500,1000.0,South,UPI,2025-11-25
+1206,286,Monitor,Electronics,5,50000,0.0,West,Net Banking,2025-01-02
+1207,152,Mouse,Electronics,3,15000,0.0,North,UPI,2025-01-08
+1208,112,Tablet,Accessories,1,20000,0.0,West,Cash,2025-09-07
+1209,139,Tablet,Electronics,4,15000,200.0,West,Card,2025-05-19
+1210,230,Keyboard,Electronics,3,500,200.0,East,UPI,2025-05-04
+1211,231,Mouse,Accessories,2,50000,100.0,West,Net Banking,2025-11-05
+1212,213,Keyboard,Accessories,2,1500,100.0,South,UPI,2025-08-16
+1213,201,Tablet,Electronics,3,2000,0.0,East,UPI,2025-01-10
+1214,213,Mouse,Accessories,1,50000,1000.0,East,UPI,2025-07-31
+1215,284,Mouse,Electronics,2,20000,100.0,East,Net Banking,2025-04-22
+1216,181,Mouse,Electronics,5,15000,100.0,North,Card,2025-01-08
+1217,287,Tablet,Electronics,3,20000,200.0,North,Cash,2025-10-19
+1218,213,Keyboard,Electronics,3,20000,1000.0,West,Card,2025-12-28
+1219,102,Keyboard,Accessories,2,500,0.0,East,UPI,2025-09-10
+1220,230,Mouse,Electronics,1,500,100.0,East,Net Banking,2025-01-14
+1221,154,Mobile,Accessories,5,2000,1000.0,South,Card,2025-08-28
+1222,187,Headphones,Accessories,1,500,1000.0,West,UPI,2025-08-30
+1223,229,Tablet,Accessories,4,500,0.0,South,Cash,2025-12-08
+1224,247,Headphones,Accessories,4,50000,1000.0,West,Cash,2025-05-29
+1225,226,Headphones,Electronics,2,1500,1000.0,West,Cash,2025-08-24
+1226,230,Keyboard,Accessories,2,2000,1000.0,North,UPI,2025-11-02
+1227,153,Keyboard,Electronics,2,50000,100.0,North,Net Banking,2025-06-16
+1228,272,Mobile,Accessories,4,1500,0.0,South,Card,2025-01-20
+1229,260,Headphones,Accessories,1,20000,1000.0,West,Cash,2025-08-04
+1230,298,Headphones,Electronics,1,50000,1000.0,East,UPI,2025-12-09
+1231,260,Mouse,Electronics,2,12000,100.0,North,UPI,2025-05-15
+1232,168,Keyboard,Electronics,5,50000,0.0,East,Card,2025-05-09
+1233,283,Headphones,Accessories,1,500,200.0,South,Cash,2025-10-21
+1234,284,Monitor,Accessories,4,1500,100.0,North,UPI,2025-09-03
+1235,223,Mobile,Electronics,3,2000,0.0,North,Card,2025-07-08
+1236,245,Monitor,Electronics,3,2000,1000.0,West,Net Banking,2025-02-13
+1237,138,Monitor,Electronics,3,1500,0.0,South,Net Banking,2025-03-27
+1238,124,Tablet,Electronics,5,500,0.0,West,Net Banking,2025-02-13
+1239,169,Tablet,Accessories,2,15000,0.0,North,Cash,2025-11-26
+1240,216,Mobile,Electronics,4,50000,200.0,South,Card,2025-05-25
+1241,198,Monitor,Electronics,5,500,0.0,North,Card,2025-02-20
+1242,298,Headphones,Electronics,4,12000,200.0,South,UPI,2025-08-30
+1243,239,Keyboard,Electronics,4,20000,1000.0,North,UPI,2025-10-21
+1244,244,Mobile,Accessories,2,1500,200.0,East,UPI,2025-02-20
+1245,197,Mouse,Electronics,3,50000,1000.0,East,Card,2025-09-23
+1246,224,Monitor,Accessories,2,2000,1000.0,West,UPI,2025-04-30
+1247,287,Mobile,Electronics,5,20000,200.0,East,Card,2025-07-19
+1248,170,Laptop,Electronics,5,15000,100.0,North,Card,2025-09-05
+1249,193,Laptop,Accessories,5,12000,500.0,North,Net Banking,2025-03-11
+1250,103,Tablet,Electronics,2,2000,0.0,East,UPI,2025-12-07
+1251,248,Keyboard,Accessories,4,1500,500.0,West,Net Banking,2025-02-26
+1252,287,Headphones,Accessories,4,50000,0.0,East,Cash,2025-02-08
+1253,264,Keyboard,Electronics,1,1500,0.0,South,Cash,2025-10-16
+1254,247,Keyboard,Accessories,5,20000,1000.0,South,Cash,2025-01-18
+1255,190,Keyboard,Accessories,4,50000,0.0,South,Card,2025-08-08
+1256,295,Keyboard,Accessories,1,500,0.0,East,Card,2025-11-09
+1257,247,Mouse,Accessories,4,15000,200.0,East,Card,2025-09-01
+1258,248,Mouse,Accessories,5,500,500.0,East,UPI,2025-12-18
+1259,196,Tablet,Accessories,3,500,200.0,South,Net Banking,2025-10-31
+1260,299,Mobile,Accessories,5,1500,0.0,West,Card,2025-10-25
+1261,152,Laptop,Accessories,2,20000,1000.0,North,Net Banking,2025-10-10
+1262,261,Keyboard,Electronics,4,15000,200.0,East,Net Banking,2025-03-15
+1263,268,Tablet,Electronics,4,50000,200.0,West,Net Banking,2025-04-20
+1264,228,Mobile,Accessories,2,50000,100.0,North,UPI,2025-06-29
+1265,139,Laptop,Electronics,2,12000,0.0,North,UPI,2025-02-01
+1266,182,Monitor,Accessories,3,2000,1000.0,North,Cash,2025-08-22
+1267,204,Headphones,Accessories,4,12000,200.0,West,Cash,2025-10-09
+1268,229,Mouse,Electronics,4,12000,200.0,West,Net Banking,2025-01-25
+1269,111,Monitor,Accessories,3,50000,1000.0,South,Cash,2025-11-27
+1270,285,Laptop,Accessories,1,1500,0.0,West,Net Banking,2025-10-06
+1271,278,Monitor,Accessories,3,500,100.0,West,UPI,2025-08-14
+1272,251,Headphones,Accessories,5,20000,200.0,West,UPI,2025-02-26
+1273,259,Tablet,Electronics,4,500,100.0,North,UPI,2025-06-29
+1274,142,Laptop,Accessories,2,500,500.0,East,Card,2025-08-20
+1275,199,Monitor,Accessories,5,15000,0.0,South,Net Banking,2025-12-09
+1276,107,Mouse,Accessories,4,50000,500.0,East,UPI,2025-10-14
+1277,244,Mouse,Electronics,3,20000,500.0,East,Net Banking,2025-03-05
+1278,190,Mobile,Accessories,5,1500,500.0,West,Cash,2025-08-20
+1279,212,Monitor,Electronics,4,15000,0.0,South,Cash,2025-10-16
+1280,160,Keyboard,Electronics,1,2000,0.0,East,UPI,2025-08-01
+1281,213,Monitor,Accessories,1,1500,1000.0,East,Net Banking,2025-09-15
+1282,102,Tablet,Accessories,2,12000,100.0,South,UPI,2025-01-18
+1283,229,Laptop,Electronics,4,1500,100.0,West,Cash,2025-06-24
+1284,148,Laptop,Accessories,1,1500,1000.0,East,UPI,2025-08-17
+1285,240,Tablet,Electronics,3,500,1000.0,North,Net Banking,2025-08-14
+1286,297,Monitor,Electronics,4,1500,500.0,East,Cash,2025-03-25
+1287,137,Tablet,Accessories,3,12000,1000.0,North,Card,2025-10-18
+1288,260,Headphones,Accessories,3,12000,200.0,West,Cash,2025-09-03
+1289,109,Tablet,Electronics,1,50000,100.0,East,Card,2025-04-20
+1290,199,Mouse,Electronics,4,1500,1000.0,South,UPI,2025-09-11
+1291,247,Tablet,Electronics,5,500,200.0,South,UPI,2025-03-29
+1292,148,Laptop,Electronics,1,1500,200.0,East,Net Banking,2025-03-13
+1293,231,Mouse,Accessories,1,2000,200.0,West,Card,2025-01-30
+1294,248,Laptop,Accessories,4,2000,200.0,West,UPI,2025-06-21
+1295,252,Mobile,Accessories,4,500,500.0,South,Card,2025-11-05
+1296,154,Keyboard,Accessories,3,50000,200.0,East,UPI,2025-12-09
+1297,220,Laptop,Accessories,4,50000,500.0,West,Cash,2025-06-26
+1298,261,Mouse,Electronics,3,12000,500.0,South,UPI,2025-05-19
+1299,252,Mobile,Accessories,1,12000,200.0,North,Net Banking,2025-07-13
+1300,216,Laptop,Accessories,2,15000,100.0,East,Cash,2025-07-05
+1301,175,Headphones,Accessories,5,500,200.0,North,Net Banking,2025-08-06
+1302,213,Tablet,Accessories,1,1500,200.0,North,Cash,2025-06-13
+1303,300,Keyboard,Accessories,4,20000,200.0,West,Card,2025-06-10
+1304,264,Laptop,Electronics,5,500,100.0,West,Net Banking,2025-01-13
+1305,266,Mobile,Electronics,2,15000,0.0,West,UPI,2025-10-23
+1306,204,Headphones,Electronics,2,12000,0.0,East,Card,2025-03-30
+1307,184,Monitor,Accessories,3,500,500.0,North,UPI,2025-11-20
+1308,212,Mobile,Electronics,5,500,500.0,East,Cash,2025-02-11
+1309,199,Tablet,Electronics,3,12000,100.0,West,Cash,2025-07-29
+1310,253,Mobile,Accessories,1,15000,1000.0,North,UPI,2025-08-17
+1311,193,Headphones,Accessories,5,12000,0.0,East,UPI,2025-12-16
+1312,246,Mobile,Accessories,1,50000,500.0,East,Card,2025-10-02
+1313,228,Headphones,Electronics,3,1500,0.0,South,UPI,2025-10-06
+1314,210,Laptop,Electronics,5,12000,100.0,East,Net Banking,2025-09-08
+1315,182,Headphones,Accessories,3,15000,100.0,West,Net Banking,2025-11-06
+1316,294,Headphones,Accessories,5,2000,1000.0,East,UPI,2025-07-27
+1317,154,Keyboard,Electronics,3,50000,1000.0,North,Net Banking,2025-11-17
+1318,263,Headphones,Electronics,2,2000,100.0,East,UPI,2025-05-20
+1319,289,Headphones,Accessories,3,20000,500.0,South,Card,2025-10-07
+1320,269,Monitor,Accessories,2,12000,0.0,North,Net Banking,2025-02-03
+1321,261,Laptop,Electronics,3,50000,200.0,North,Net Banking,2025-11-05
+1322,168,Tablet,Accessories,5,1500,1000.0,South,UPI,2025-01-18
+1323,133,Keyboard,Electronics,5,12000,200.0,West,Net Banking,2025-02-26
+1324,242,Monitor,Electronics,5,1500,500.0,North,Cash,2025-04-22
+1325,121,Mouse,Electronics,4,500,1000.0,West,Card,2025-01-05
+1326,148,Laptop,Electronics,1,2000,200.0,North,Card,2025-07-01
+1327,248,Laptop,Accessories,5,50000,500.0,North,Net Banking,2025-01-13
+1328,228,Mouse,Accessories,2,1500,0.0,West,Net Banking,2025-12-05
+1329,236,Tablet,Electronics,5,15000,500.0,North,Cash,2025-10-12
+1330,235,Headphones,Electronics,4,1500,1000.0,West,Cash,2025-09-16
+1331,295,Monitor,Electronics,2,15000,100.0,South,Net Banking,2025-03-31
+1332,245,Mobile,Electronics,4,12000,0.0,West,Net Banking,2025-04-14
+1333,228,Keyboard,Electronics,2,50000,200.0,South,Cash,2025-07-05
+1334,133,Mobile,Accessories,3,1500,1000.0,North,UPI,2025-09-07
+1335,276,Mouse,Accessories,1,20000,100.0,West,Cash,2025-09-12
+1336,287,Laptop,Accessories,1,1500,500.0,North,UPI,2025-03-17
+1337,215,Tablet,Accessories,4,20000,100.0,West,Card,2025-04-18
+1338,219,Laptop,Electronics,1,50000,1000.0,South,Card,2025-06-05
+1339,122,Keyboard,Electronics,4,1500,1000.0,South,Cash,2025-03-23
+1340,258,Laptop,Electronics,4,15000,100.0,West,UPI,2025-03-18
+1341,138,Laptop,Electronics,4,1500,500.0,South,Cash,2025-09-15
+1342,209,Keyboard,Electronics,1,2000,100.0,North,Cash,2025-05-07
+1343,151,Monitor,Accessories,4,12000,1000.0,North,UPI,2025-10-09
+1344,282,Monitor,Electronics,1,500,1000.0,East,Cash,2025-03-29
+1345,108,Keyboard,Accessories,4,15000,200.0,South,Card,2025-07-23
+1346,127,Tablet,Accessories,5,2000,200.0,North,Net Banking,2025-01-16
+1347,127,Mouse,Accessories,4,20000,0.0,West,Net Banking,2025-05-31
+1348,121,Laptop,Accessories,2,12000,1000.0,South,Cash,2025-09-11
+1349,130,Tablet,Electronics,4,50000,200.0,North,UPI,2025-07-07
+1350,197,Laptop,Accessories,3,15000,100.0,South,UPI,2025-11-25
+1351,128,Mouse,Accessories,4,500,500.0,West,Card,2025-02-01
+1352,211,Monitor,Accessories,2,12000,100.0,North,UPI,2025-09-28
+1353,292,Tablet,Electronics,2,20000,500.0,East,UPI,2025-01-05
+1354,297,Headphones,Electronics,1,500,200.0,East,Card,2025-11-26
+1355,161,Headphones,Electronics,5,50000,0.0,South,Cash,2025-11-04
+1356,148,Headphones,Accessories,4,50000,100.0,West,Net Banking,2025-11-29
+1357,247,Monitor,Accessories,1,20000,100.0,North,Card,2025-06-18
+1358,104,Monitor,Electronics,5,15000,100.0,West,Cash,2025-06-30
+1359,135,Mouse,Accessories,4,20000,500.0,North,Card,2025-06-27
+1360,292,Laptop,Electronics,3,1500,200.0,South,Cash,2025-05-23
+1361,149,Mouse,Electronics,4,50000,100.0,North,Card,2025-12-28
+1362,117,Mouse,Accessories,2,12000,100.0,West,Cash,2025-09-05
+1363,272,Monitor,Accessories,2,1500,0.0,West,Card,2025-05-07
+1364,258,Headphones,Accessories,3,2000,0.0,South,Cash,2025-09-20
+1365,146,Mobile,Accessories,1,500,200.0,West,Card,2025-02-09
+1366,217,Laptop,Electronics,5,1500,200.0,North,Net Banking,2025-12-21
+1367,106,Monitor,Electronics,4,500,1000.0,South,Net Banking,2025-09-12
+1368,199,Headphones,Electronics,2,20000,0.0,North,UPI,2025-05-23
+1369,224,Tablet,Electronics,1,1500,1000.0,West,Cash,2025-08-28
+1370,137,Mobile,Electronics,3,20000,500.0,South,Card,2025-08-16
+1371,124,Mobile,Accessories,2,2000,1000.0,North,Cash,2025-12-07
+1372,193,Monitor,Electronics,3,50000,100.0,West,Net Banking,2025-07-17
+1373,146,Keyboard,Electronics,4,2000,1000.0,West,Cash,2025-03-06
+1374,281,Laptop,Electronics,5,50000,200.0,East,Card,2025-01-11
+1375,195,Mobile,Accessories,2,20000,500.0,West,Cash,2025-04-18
+1376,199,Monitor,Accessories,2,50000,100.0,North,Card,2025-01-26
+1377,288,Monitor,Accessories,4,500,1000.0,South,Net Banking,2025-05-31
+1378,216,Headphones,Accessories,1,12000,500.0,East,Net Banking,2025-08-09
+1379,291,Tablet,Electronics,5,2000,500.0,West,Net Banking,2025-12-07
+1380,260,Keyboard,Electronics,2,1500,100.0,West,UPI,2025-08-25
+1381,261,Laptop,Accessories,5,2000,1000.0,West,Net Banking,2025-08-25
+1382,167,Mouse,Accessories,2,500,500.0,North,Cash,2025-08-07
+1383,228,Tablet,Electronics,5,50000,500.0,East,UPI,2025-05-31
+1384,118,Tablet,Electronics,3,500,0.0,North,Net Banking,2025-05-03
+1385,125,Headphones,Accessories,2,15000,500.0,East,Cash,2025-05-24
+1386,154,Mobile,Accessories,5,15000,0.0,South,Cash,2025-07-08
+1387,158,Mobile,Accessories,1,1500,1000.0,North,Cash,2025-09-12
+1388,167,Headphones,Accessories,3,500,1000.0,North,Card,2025-03-09
+1389,204,Monitor,Electronics,3,20000,1000.0,South,UPI,2025-04-14
+1390,274,Mobile,Electronics,1,1500,200.0,East,Cash,2025-12-02
+1391,124,Keyboard,Electronics,5,20000,1000.0,West,Card,2025-06-08
+1392,214,Laptop,Accessories,4,1500,500.0,South,Net Banking,2025-11-05
+1393,132,Tablet,Accessories,1,15000,100.0,West,Cash,2025-12-28
+1394,275,Tablet,Electronics,5,1500,0.0,West,Card,2025-10-27
+1395,186,Keyboard,Electronics,1,15000,200.0,South,Cash,2025-03-31
+1396,251,Mobile,Electronics,1,50000,1000.0,East,UPI,2025-12-23
+1397,294,Tablet,Electronics,2,20000,1000.0,West,UPI,2025-09-13
+1398,227,Mouse,Accessories,5,500,100.0,South,Net Banking,2025-12-19
+1399,255,Laptop,Electronics,4,1500,100.0,North,Cash,2025-08-08
+1400,230,Laptop,Electronics,2,15000,200.0,North,Card,2025-01-09
+1401,117,Tablet,Electronics,1,2000,0.0,North,Net Banking,2025-01-12
+1402,204,Headphones,Electronics,1,20000,1000.0,South,Cash,2025-11-21
+1403,261,Tablet,Electronics,1,1500,200.0,North,Net Banking,2025-09-01
+1404,237,Headphones,Electronics,5,12000,500.0,West,Card,2025-07-01
+1405,143,Tablet,Electronics,5,50000,500.0,North,Net Banking,2025-10-11
+1406,276,Mouse,Accessories,2,50000,200.0,North,Net Banking,2025-11-08
+1407,139,Monitor,Accessories,4,2000,1000.0,West,Net Banking,2025-04-09
+1408,270,Laptop,Accessories,2,15000,200.0,North,Cash,2025-07-16
+1409,126,Tablet,Accessories,3,1500,1000.0,West,Card,2025-08-14
+1410,199,Mouse,Electronics,1,20000,100.0,North,UPI,2025-11-29
+1411,150,Headphones,Accessories,1,15000,200.0,West,Cash,2025-04-13
+1412,253,Headphones,Accessories,1,50000,1000.0,North,UPI,2025-04-16
+1413,252,Laptop,Electronics,2,15000,200.0,West,UPI,2025-12-31
+1414,113,Keyboard,Electronics,2,50000,200.0,South,Cash,2025-02-27
+1415,160,Tablet,Accessories,1,15000,1000.0,West,Cash,2025-03-19
+1416,235,Mobile,Accessories,2,2000,1000.0,North,Card,2025-03-16
+1417,157,Headphones,Electronics,5,500,0.0,North,Card,2025-02-11
+1418,136,Monitor,Accessories,5,2000,200.0,East,Net Banking,2025-11-20
+1419,273,Monitor,Electronics,2,2000,500.0,West,UPI,2025-06-30
+1420,120,Headphones,Electronics,1,500,200.0,South,Card,2025-02-02
+1421,165,Keyboard,Electronics,2,500,200.0,West,Net Banking,2025-03-12
+1422,108,Keyboard,Electronics,2,1500,1000.0,West,Card,2025-02-25
+1423,244,Mouse,Accessories,2,20000,200.0,South,Cash,2025-04-15
+1424,242,Monitor,Electronics,3,20000,200.0,West,Card,2025-07-19
+1425,215,Mouse,Electronics,5,1500,500.0,South,UPI,2025-04-11
+1426,243,Monitor,Accessories,4,2000,1000.0,South,Card,2025-09-13
+1427,192,Tablet,Electronics,4,2000,200.0,West,UPI,2025-11-03
+1428,198,Tablet,Accessories,3,50000,100.0,West,Cash,2025-03-15
+1429,166,Mobile,Accessories,2,50000,0.0,North,UPI,2025-06-20
+1430,132,Tablet,Accessories,3,20000,500.0,North,Card,2025-05-23
+1431,291,Mobile,Electronics,3,1500,200.0,East,Net Banking,2025-06-15
+1432,186,Tablet,Accessories,1,12000,100.0,East,Cash,2025-09-18
+1433,151,Laptop,Accessories,5,12000,200.0,West,Card,2025-08-09
+1434,253,Tablet,Electronics,4,1500,200.0,South,Cash,2025-03-24
+1435,286,Mouse,Accessories,2,50000,1000.0,East,Cash,2025-07-01
+1436,163,Headphones,Accessories,4,20000,1000.0,West,Card,2025-11-03
+1437,290,Mouse,Accessories,4,20000,1000.0,East,Card,2025-01-10
+1438,225,Headphones,Accessories,5,50000,100.0,South,Net Banking,2025-01-04
+1439,250,Keyboard,Accessories,4,12000,200.0,West,Cash,2025-12-17
+1440,158,Mouse,Electronics,4,15000,0.0,South,Cash,2025-12-02
+1441,158,Keyboard,Accessories,3,15000,500.0,West,Card,2025-10-19
+1442,186,Mobile,Accessories,5,50000,1000.0,East,UPI,2025-10-08
+1443,149,Mobile,Electronics,1,15000,1000.0,North,Card,2025-08-03
+1444,280,Laptop,Electronics,2,500,200.0,East,Cash,2025-04-08
+1445,270,Tablet,Electronics,4,1500,200.0,East,Card,2025-04-11
+1446,170,Mouse,Accessories,2,1500,100.0,North,Net Banking,2025-01-09
+1447,115,Keyboard,Electronics,1,50000,100.0,North,UPI,2025-03-02
+1448,154,Headphones,Accessories,2,2000,1000.0,West,Card,2025-11-05
+1449,288,Mobile,Accessories,1,12000,200.0,West,Net Banking,2025-05-26
+1450,201,Tablet,Electronics,3,50000,0.0,South,Cash,2025-03-04
+1451,108,Mobile,Electronics,4,15000,500.0,South,Card,2025-05-01
+1452,153,Headphones,Accessories,1,12000,200.0,East,Cash,2025-08-14
+1453,160,Tablet,Electronics,2,2000,200.0,North,Net Banking,2025-04-15
+1454,208,Tablet,Accessories,4,15000,100.0,South,Cash,2025-09-17
+1455,105,Keyboard,Electronics,3,20000,500.0,East,Net Banking,2025-12-15
+1456,203,Keyboard,Electronics,4,500,1000.0,North,Net Banking,2025-09-12
+1457,296,Mouse,Electronics,1,15000,200.0,West,Net Banking,2025-07-26
+1458,106,Mouse,Accessories,3,500,1000.0,East,Card,2025-01-28
+1459,209,Monitor,Electronics,2,12000,200.0,West,Cash,2025-06-19
+1460,216,Monitor,Accessories,3,500,1000.0,South,Cash,2025-12-02
+1461,194,Laptop,Accessories,3,12000,500.0,South,UPI,2025-03-17
+1462,147,Mobile,Accessories,5,12000,100.0,North,UPI,2025-04-26
+1463,199,Mouse,Accessories,3,12000,500.0,East,UPI,2025-03-10
+1464,155,Keyboard,Electronics,3,12000,0.0,West,UPI,2025-12-20
+1465,268,Headphones,Accessories,4,12000,100.0,North,Cash,2025-08-22
+1466,152,Keyboard,Accessories,2,15000,500.0,South,Net Banking,2025-01-01
+1467,244,Mobile,Electronics,4,12000,0.0,South,Net Banking,2025-06-16
+1468,113,Monitor,Accessories,4,15000,200.0,East,Card,2025-12-18
+1469,214,Keyboard,Electronics,1,12000,200.0,West,Net Banking,2025-08-06
+1470,224,Laptop,Accessories,4,500,1000.0,East,Cash,2025-09-30
+1471,206,Mobile,Electronics,5,20000,100.0,West,Cash,2025-09-08
+1472,258,Monitor,Accessories,5,12000,200.0,West,Cash,2025-12-13
+1473,247,Headphones,Electronics,1,2000,100.0,East,Card,2025-12-10
+1474,245,Monitor,Accessories,2,12000,200.0,North,UPI,2025-06-23
+1475,220,Tablet,Accessories,2,12000,1000.0,East,Net Banking,2025-06-19
+1476,163,Laptop,Electronics,4,500,500.0,East,Cash,2025-09-03
+1477,119,Mobile,Electronics,4,1500,1000.0,South,Cash,2025-03-31
+1478,192,Headphones,Electronics,4,500,0.0,South,UPI,2025-02-18
+1479,158,Laptop,Electronics,2,2000,200.0,East,Cash,2025-10-21
+1480,283,Monitor,Accessories,3,1500,0.0,East,Net Banking,2025-05-30
+1481,190,Laptop,Accessories,5,50000,0.0,South,Card,2025-05-12
+1482,217,Mobile,Electronics,3,50000,100.0,West,Cash,2025-02-28
+1483,162,Mouse,Accessories,3,2000,200.0,East,Net Banking,2025-11-20
+1484,123,Laptop,Electronics,2,500,0.0,North,Cash,2025-07-18
+1485,227,Tablet,Electronics,3,15000,500.0,North,UPI,2025-08-03
+1486,237,Laptop,Accessories,1,2000,0.0,North,Cash,2025-02-18
+1487,240,Monitor,Accessories,4,20000,500.0,East,Cash,2025-08-20
+1488,229,Monitor,Accessories,1,1500,100.0,West,Card,2025-09-04
+1489,158,Headphones,Accessories,5,1500,0.0,West,UPI,2025-08-27
+1490,222,Monitor,Accessories,4,12000,1000.0,South,UPI,2025-06-17
+1491,101,Keyboard,Accessories,3,50000,100.0,East,Card,2025-02-17
+1492,134,Mobile,Accessories,5,1500,500.0,West,Cash,2025-02-20
+1493,196,Mobile,Electronics,4,2000,100.0,East,Net Banking,2025-10-26
+1494,226,Mouse,Electronics,3,1500,0.0,South,UPI,2025-04-08
+1495,218,Mouse,Electronics,1,2000,200.0,South,UPI,2025-08-04
+1496,148,Mobile,Electronics,4,15000,200.0,South,Cash,2025-06-26
+1497,189,Tablet,Electronics,3,12000,500.0,North,Cash,2025-03-21
+1498,217,Mouse,Accessories,1,50000,500.0,East,UPI,2025-07-04
+1499,229,Headphones,Electronics,5,1500,200.0,South,Cash,2025-01-27
+1500,116,Monitor,Electronics,5,2000,500.0,East,Net Banking,2025-07-14
+1501,289,Mobile,Electronics,5,500,100.0,North,UPI,2025-08-02
+1502,292,Mouse,Electronics,5,50000,1000.0,North,Net Banking,2025-12-08
+1503,291,Mobile,Electronics,2,15000,1000.0,South,Net Banking,2025-04-24
+1504,169,Keyboard,Electronics,4,2000,100.0,South,Cash,2025-08-30
+1505,122,Laptop,Electronics,4,20000,1000.0,West,Net Banking,2025-05-04
+1506,193,Monitor,Accessories,2,20000,0.0,East,Cash,2025-11-01
+1507,295,Mobile,Accessories,3,12000,100.0,South,Card,2025-03-17
+1508,176,Laptop,Electronics,3,12000,500.0,West,Cash,2025-11-07
+1509,254,Mouse,Accessories,5,15000,100.0,East,Net Banking,2025-11-08
+1510,244,Laptop,Accessories,1,15000,200.0,South,Card,2025-07-15
+1511,279,Monitor,Accessories,3,12000,500.0,West,Cash,2025-12-17
+1512,186,Mobile,Accessories,1,1500,200.0,West,Net Banking,2025-02-13
+1513,285,Keyboard,Electronics,4,1500,500.0,East,UPI,2025-07-05
+1514,129,Tablet,Accessories,1,2000,1000.0,West,UPI,2025-12-09
+1515,169,Mouse,Accessories,4,500,100.0,East,Cash,2025-09-03
+1516,147,Mobile,Accessories,2,2000,0.0,East,Cash,2025-03-25
+1517,194,Monitor,Electronics,2,500,500.0,East,UPI,2025-07-26
+1518,290,Mouse,Electronics,5,15000,500.0,North,Net Banking,2025-05-31
+1519,297,Headphones,Electronics,3,50000,200.0,West,Net Banking,2025-06-05
+1520,244,Laptop,Electronics,5,2000,1000.0,East,Net Banking,2025-01-16
+1521,276,Tablet,Electronics,4,2000,200.0,South,Cash,2025-06-14
+1522,185,Monitor,Electronics,5,500,200.0,North,Card,2025-05-25
+1523,139,Headphones,Electronics,1,15000,1000.0,North,Card,2025-02-06
+1524,200,Mobile,Accessories,4,15000,0.0,West,Card,2025-11-29
+1525,133,Keyboard,Accessories,2,20000,200.0,East,Card,2025-02-14
+1526,201,Mouse,Accessories,3,500,200.0,West,Card,2025-07-25
+1527,123,Laptop,Electronics,4,15000,500.0,North,Cash,2025-03-03
+1528,110,Mouse,Electronics,4,12000,1000.0,East,Cash,2025-12-22
+1529,169,Tablet,Electronics,1,1500,100.0,South,Card,2025-11-04
+1530,200,Mobile,Electronics,3,20000,0.0,East,Cash,2025-01-19
+1531,134,Mouse,Electronics,2,12000,0.0,North,Cash,2025-12-31
+1532,280,Laptop,Accessories,4,50000,1000.0,South,Card,2025-10-27
+1533,238,Mobile,Accessories,4,2000,500.0,East,Net Banking,2025-01-07
+1534,247,Mouse,Electronics,1,20000,500.0,South,Cash,2025-09-06
+1535,286,Keyboard,Electronics,5,50000,1000.0,South,Net Banking,2025-04-27
+1536,196,Monitor,Electronics,2,2000,500.0,North,Cash,2025-03-09
+1537,101,Mobile,Electronics,3,1500,0.0,South,Cash,2025-02-03
+1538,169,Monitor,Accessories,4,15000,0.0,West,Card,2025-07-13
+1539,104,Mobile,Electronics,4,12000,100.0,North,Cash,2025-11-21
+1540,116,Keyboard,Electronics,2,500,1000.0,West,UPI,2025-02-24
+1541,124,Monitor,Electronics,5,12000,200.0,South,UPI,2025-09-23
+1542,180,Headphones,Electronics,4,1500,200.0,West,Card,2025-02-11
+1543,102,Laptop,Accessories,2,50000,100.0,East,Net Banking,2025-10-24
+1544,228,Headphones,Electronics,1,500,100.0,South,Net Banking,2025-08-19
+1545,260,Mouse,Electronics,5,15000,500.0,East,Net Banking,2025-01-10
+1546,184,Keyboard,Accessories,3,1500,100.0,West,UPI,2025-12-24
+1547,252,Headphones,Accessories,4,500,100.0,East,Net Banking,2025-05-08
+1548,240,Mobile,Accessories,2,1500,200.0,South,Net Banking,2025-06-28
+1549,278,Mouse,Electronics,1,1500,500.0,East,Card,2025-07-12
+1550,263,Mouse,Electronics,3,15000,100.0,West,Net Banking,2025-04-02
+1551,224,Headphones,Accessories,2,20000,100.0,West,UPI,2025-08-19
+1552,133,Headphones,Accessories,2,2000,500.0,West,UPI,2025-03-19
+1553,261,Keyboard,Accessories,3,500,1000.0,South,UPI,2025-03-26
+1554,289,Laptop,Accessories,1,15000,500.0,West,Card,2025-01-30
+1555,279,Headphones,Accessories,1,1500,200.0,South,Card,2025-08-01
+1556,271,Tablet,Accessories,5,15000,1000.0,East,Cash,2025-02-18
+1557,201,Headphones,Electronics,4,20000,0.0,West,Net Banking,2025-09-22
+1558,112,Monitor,Electronics,3,2000,500.0,East,Card,2025-05-25
+1559,167,Mobile,Electronics,3,12000,200.0,North,UPI,2025-03-10
+1560,165,Tablet,Accessories,3,500,1000.0,East,UPI,2025-02-27
+1561,261,Tablet,Accessories,1,2000,500.0,North,Card,2025-07-04
+1562,268,Monitor,Accessories,4,50000,100.0,East,Card,2025-03-03
+1563,174,Monitor,Accessories,5,500,500.0,South,Card,2025-11-04
+1564,143,Mouse,Accessories,2,2000,0.0,East,Cash,2025-10-23
+1565,144,Laptop,Accessories,2,1500,500.0,South,UPI,2025-06-15
+1566,129,Mobile,Electronics,3,500,1000.0,South,Cash,2025-06-20
+1567,241,Keyboard,Electronics,4,500,1000.0,West,Cash,2025-03-04
+1568,112,Tablet,Accessories,1,15000,500.0,South,Net Banking,2025-05-27
+1569,195,Keyboard,Electronics,4,1500,1000.0,North,UPI,2025-11-02
+1570,146,Headphones,Accessories,4,50000,100.0,West,UPI,2025-06-10
+1571,230,Headphones,Electronics,1,12000,500.0,West,Card,2025-05-21
+1572,135,Keyboard,Accessories,3,20000,100.0,East,Card,2025-11-30
+1573,181,Headphones,Accessories,4,2000,100.0,South,Net Banking,2025-04-07
+1574,190,Laptop,Electronics,2,15000,200.0,South,Cash,2025-08-09
+1575,108,Monitor,Electronics,1,2000,500.0,North,Card,2025-02-12
+1576,193,Headphones,Accessories,5,50000,1000.0,East,Card,2025-10-19
+1577,254,Mouse,Accessories,3,50000,100.0,East,UPI,2025-04-18
+1578,190,Headphones,Electronics,1,500,200.0,West,UPI,2025-09-23
+1579,262,Mobile,Electronics,5,20000,500.0,West,Card,2025-04-05
+1580,215,Laptop,Accessories,5,50000,500.0,West,UPI,2025-09-19
+1581,205,Mobile,Electronics,4,2000,0.0,North,Net Banking,2025-11-09
+1582,235,Mobile,Accessories,4,1500,0.0,North,Card,2025-03-12
+1583,296,Mouse,Accessories,4,1500,100.0,West,UPI,2025-08-07
+1584,158,Laptop,Accessories,1,500,0.0,East,Net Banking,2025-01-21
+1585,214,Laptop,Accessories,1,12000,100.0,North,UPI,2025-04-02
+1586,175,Laptop,Electronics,3,2000,1000.0,East,UPI,2025-05-07
+1587,257,Laptop,Electronics,4,2000,100.0,East,UPI,2025-03-21
+1588,220,Laptop,Electronics,5,50000,0.0,South,Card,2025-11-08
+1589,264,Mouse,Electronics,2,20000,1000.0,West,Cash,2025-08-26
+1590,121,Headphones,Electronics,3,2000,0.0,South,UPI,2025-07-01
+1591,264,Mobile,Electronics,1,15000,100.0,West,Net Banking,2025-01-25
+1592,238,Laptop,Electronics,3,12000,200.0,West,Card,2025-06-05
+1593,201,Tablet,Accessories,3,50000,500.0,East,Card,2025-01-05
+1594,252,Headphones,Electronics,3,15000,0.0,West,Net Banking,2025-04-30
+1595,292,Headphones,Electronics,3,500,100.0,East,UPI,2025-10-04
+1596,277,Mobile,Accessories,2,1500,1000.0,East,Cash,2025-01-18
+1597,199,Mouse,Electronics,4,500,0.0,West,UPI,2025-07-17
+1598,136,Keyboard,Electronics,5,1500,0.0,East,Net Banking,2025-02-26
+1599,196,Keyboard,Accessories,3,500,500.0,East,Card,2025-04-03
+1600,252,Headphones,Electronics,3,2000,100.0,East,Cash,2025-01-19
+1601,251,Monitor,Electronics,3,15000,200.0,North,Card,2025-12-19
+1602,290,Monitor,Electronics,4,1500,1000.0,East,Net Banking,2025-07-12
+1603,137,Mobile,Accessories,1,50000,100.0,North,UPI,2025-08-25
+1604,112,Keyboard,Electronics,1,15000,1000.0,North,Cash,2025-10-04
+1605,213,Headphones,Electronics,2,50000,0.0,East,Card,2025-08-15
+1606,283,Mouse,Accessories,1,15000,500.0,East,Card,2025-08-21
+1607,113,Keyboard,Electronics,3,15000,500.0,North,Card,2025-02-09
+1608,123,Headphones,Accessories,3,500,200.0,North,UPI,2025-11-19
+1609,199,Headphones,Accessories,3,1500,500.0,East,Cash,2025-06-02
+1610,205,Laptop,Electronics,2,1500,0.0,East,UPI,2025-05-07
+1611,130,Mouse,Accessories,3,20000,200.0,West,UPI,2025-08-25
+1612,117,Laptop,Accessories,1,15000,100.0,North,UPI,2025-02-24
+1613,213,Mobile,Electronics,4,2000,500.0,North,Net Banking,2025-06-21
+1614,162,Laptop,Accessories,4,2000,200.0,West,Net Banking,2025-04-19
+1615,184,Tablet,Accessories,5,50000,0.0,North,Net Banking,2025-12-20
+1616,212,Laptop,Electronics,1,50000,1000.0,South,Cash,2025-07-03
+1617,186,Tablet,Electronics,3,500,1000.0,North,UPI,2025-07-17
+1618,241,Keyboard,Electronics,4,15000,0.0,West,UPI,2025-03-28
+1619,287,Monitor,Accessories,1,50000,0.0,South,Net Banking,2025-07-20
+1620,119,Headphones,Electronics,4,50000,1000.0,East,UPI,2025-12-03
+1621,277,Tablet,Accessories,3,12000,200.0,West,UPI,2025-11-18
+1622,200,Mouse,Accessories,4,15000,1000.0,West,Card,2025-10-02
+1623,240,Laptop,Accessories,5,500,0.0,East,UPI,2025-07-30
+1624,289,Tablet,Accessories,5,50000,500.0,West,Card,2025-04-28
+1625,247,Mouse,Accessories,4,500,100.0,North,UPI,2025-07-10
+1626,176,Monitor,Accessories,1,1500,500.0,East,Cash,2025-02-11
+1627,109,Monitor,Accessories,1,500,500.0,West,Net Banking,2025-02-11
+1628,299,Laptop,Electronics,1,2000,0.0,East,Card,2025-11-11
+1629,128,Mobile,Electronics,4,2000,1000.0,East,Net Banking,2025-10-03
+1630,228,Laptop,Accessories,1,500,200.0,East,Card,2025-11-25
+1631,152,Keyboard,Accessories,3,2000,500.0,South,Card,2025-01-17
+1632,183,Tablet,Electronics,5,1500,1000.0,West,Card,2025-10-10
+1633,211,Headphones,Accessories,3,15000,200.0,South,Cash,2025-09-15
+1634,244,Mobile,Electronics,1,2000,500.0,West,UPI,2025-03-04
+1635,217,Laptop,Electronics,3,2000,200.0,North,Card,2025-03-03
+1636,169,Mouse,Electronics,1,500,1000.0,North,Cash,2025-04-10
+1637,199,Mobile,Accessories,4,1500,100.0,North,Card,2025-01-19
+1638,240,Tablet,Accessories,3,20000,1000.0,West,UPI,2025-01-17
+1639,125,Mobile,Electronics,4,20000,0.0,East,Card,2025-11-21
+1640,280,Tablet,Electronics,4,20000,200.0,East,Cash,2025-09-03
+1641,223,Laptop,Electronics,2,20000,100.0,South,UPI,2025-09-08
+1642,153,Tablet,Electronics,1,15000,200.0,South,Cash,2025-03-22
+1643,251,Mobile,Electronics,5,500,200.0,North,UPI,2025-02-08
+1644,244,Mouse,Accessories,1,500,500.0,South,UPI,2025-02-05
+1645,157,Monitor,Electronics,5,12000,0.0,West,Net Banking,2025-07-16
+1646,139,Mobile,Accessories,1,1500,200.0,West,Net Banking,2025-06-07
+1647,209,Tablet,Electronics,4,20000,1000.0,South,Net Banking,2025-07-23
+1648,281,Monitor,Accessories,3,15000,1000.0,South,UPI,2025-07-15
+1649,142,Tablet,Accessories,3,1500,500.0,South,Card,2025-08-04
+1650,286,Mouse,Accessories,2,20000,0.0,South,Cash,2025-10-12
+1651,267,Tablet,Accessories,5,15000,0.0,North,Cash,2025-07-15
+1652,242,Laptop,Accessories,5,1500,1000.0,North,Cash,2025-11-03
+1653,222,Headphones,Accessories,5,500,100.0,South,Net Banking,2025-06-01
+1654,233,Mobile,Electronics,4,500,500.0,West,UPI,2025-01-14
+1655,263,Headphones,Accessories,5,50000,500.0,North,Net Banking,2025-11-21
+1656,175,Tablet,Electronics,3,2000,1000.0,West,Card,2025-05-26
+1657,246,Mouse,Accessories,4,20000,1000.0,East,UPI,2025-02-26
+1658,176,Mobile,Accessories,1,12000,100.0,West,Cash,2025-07-30
+1659,109,Tablet,Electronics,5,1500,100.0,South,Net Banking,2025-09-25
+1660,174,Monitor,Accessories,5,12000,0.0,East,Net Banking,2025-07-29
+1661,286,Keyboard,Electronics,1,50000,500.0,North,Card,2025-01-17
+1662,245,Tablet,Electronics,5,2000,500.0,North,Card,2025-10-13
+1663,107,Headphones,Electronics,1,1500,1000.0,East,Net Banking,2025-12-10
+1664,274,Mobile,Electronics,4,15000,0.0,West,Card,2025-07-22
+1665,241,Headphones,Accessories,3,20000,500.0,North,Cash,2025-04-09
+1666,268,Mobile,Accessories,1,2000,0.0,South,Card,2025-10-06
+1667,270,Tablet,Electronics,2,500,0.0,East,Card,2025-07-28
+1668,237,Laptop,Accessories,1,50000,1000.0,South,Net Banking,2025-05-09
+1669,278,Monitor,Accessories,5,2000,0.0,East,Net Banking,2025-12-01
+1670,127,Tablet,Electronics,4,20000,100.0,North,UPI,2025-10-15
+1671,222,Headphones,Accessories,4,2000,100.0,West,UPI,2025-09-09
+1672,294,Keyboard,Electronics,1,20000,200.0,East,Net Banking,2025-09-22
+1673,105,Keyboard,Electronics,3,500,1000.0,East,Card,2025-09-28
+1674,129,Mouse,Accessories,2,1500,200.0,South,Card,2025-07-07
+1675,265,Mobile,Accessories,4,15000,100.0,North,UPI,2025-08-02
+1676,266,Headphones,Accessories,5,500,200.0,South,UPI,2025-10-10
+1677,183,Mouse,Electronics,5,15000,1000.0,North,UPI,2025-07-30
+1678,236,Headphones,Electronics,3,1500,1000.0,South,Cash,2025-12-31
+1679,209,Mobile,Accessories,4,2000,0.0,East,Cash,2025-03-17
+1680,165,Tablet,Accessories,1,15000,500.0,South,UPI,2025-05-28
+1681,186,Tablet,Accessories,5,50000,0.0,West,Card,2025-11-17
+1682,245,Keyboard,Accessories,3,50000,1000.0,North,UPI,2025-08-01
+1683,171,Tablet,Electronics,4,20000,100.0,North,Cash,2025-04-19
+1684,145,Tablet,Accessories,4,500,100.0,East,Card,2025-05-09
+1685,232,Laptop,Electronics,4,1500,0.0,North,Cash,2025-01-10
+1686,136,Keyboard,Electronics,4,20000,1000.0,West,Card,2025-02-16
+1687,170,Mouse,Accessories,4,500,100.0,South,Cash,2025-11-11
+1688,259,Monitor,Accessories,5,500,1000.0,East,Card,2025-04-06
+1689,119,Laptop,Accessories,3,20000,100.0,West,Card,2025-04-13
+1690,289,Mouse,Electronics,4,12000,1000.0,North,Card,2025-12-08
+1691,208,Mobile,Accessories,2,500,200.0,North,Card,2025-05-26
+1692,282,Laptop,Accessories,2,12000,1000.0,West,Net Banking,2025-01-27
+1693,267,Mouse,Electronics,3,50000,1000.0,South,Cash,2025-08-08
+1694,191,Mobile,Accessories,1,50000,0.0,South,Cash,2025-01-18
+1695,190,Keyboard,Electronics,1,500,200.0,East,Net Banking,2025-06-16
+1696,119,Monitor,Accessories,1,50000,500.0,North,Card,2025-03-23
+1697,139,Mobile,Electronics,2,1500,0.0,West,Card,2025-03-13
+1698,226,Tablet,Accessories,1,12000,500.0,South,Cash,2025-11-06
+1699,295,Headphones,Accessories,5,12000,100.0,East,Net Banking,2025-09-11
+1700,273,Mobile,Electronics,4,500,500.0,North,Card,2025-06-11
+1701,241,Mobile,Electronics,2,50000,1000.0,North,Card,2025-11-23
+1702,226,Monitor,Accessories,3,15000,500.0,East,Card,2025-02-07
+1703,158,Headphones,Electronics,3,20000,0.0,East,UPI,2025-07-20
+1704,248,Tablet,Electronics,4,20000,0.0,South,Net Banking,2025-07-19
+1705,300,Mouse,Electronics,2,12000,500.0,West,Card,2025-09-12
+1706,161,Mouse,Electronics,1,500,0.0,North,UPI,2025-06-28
+1707,227,Mobile,Accessories,1,500,0.0,West,Net Banking,2025-02-04
+1708,205,Headphones,Accessories,5,1500,500.0,North,Card,2025-03-23
+1709,267,Headphones,Electronics,5,2000,200.0,North,Cash,2025-08-08
+1710,101,Tablet,Electronics,1,2000,200.0,West,UPI,2025-06-07
+1711,231,Monitor,Electronics,3,12000,100.0,East,UPI,2025-01-04
+1712,192,Keyboard,Electronics,3,20000,0.0,South,Card,2025-06-16
+1713,290,Mouse,Accessories,5,1500,500.0,North,Card,2025-07-23
+1714,291,Monitor,Accessories,4,1500,0.0,East,UPI,2025-07-13
+1715,213,Laptop,Electronics,1,1500,1000.0,North,Cash,2025-08-23
+1716,253,Mouse,Electronics,5,12000,0.0,South,Cash,2025-07-25
+1717,156,Monitor,Electronics,5,2000,0.0,North,Net Banking,2025-05-30
+1718,261,Mouse,Accessories,1,20000,200.0,South,Card,2025-06-08
+1719,266,Keyboard,Electronics,1,1500,500.0,South,Cash,2025-10-06
+1720,217,Laptop,Accessories,3,20000,0.0,North,Net Banking,2025-10-31
+1721,234,Keyboard,Electronics,4,50000,200.0,North,Cash,2025-06-15
+1722,158,Tablet,Accessories,4,500,100.0,South,Card,2025-11-07
+1723,144,Laptop,Electronics,1,500,200.0,East,Net Banking,2025-03-09
+1724,273,Mobile,Accessories,2,20000,200.0,West,Net Banking,2025-03-29
+1725,260,Monitor,Electronics,5,15000,200.0,South,Net Banking,2025-08-05
+1726,273,Laptop,Electronics,5,15000,0.0,North,Cash,2025-01-01
+1727,161,Tablet,Electronics,1,12000,0.0,North,Card,2025-05-15
+1728,147,Tablet,Accessories,2,12000,100.0,East,Net Banking,2025-07-04
+1729,249,Keyboard,Electronics,3,500,1000.0,West,UPI,2025-12-17
+1730,180,Mouse,Accessories,1,50000,1000.0,South,Card,2025-05-20
+1731,218,Laptop,Accessories,1,2000,1000.0,South,UPI,2025-04-16
+1732,264,Monitor,Electronics,5,2000,100.0,West,UPI,2025-05-13
+1733,247,Laptop,Electronics,1,12000,1000.0,South,Net Banking,2025-04-18
+1734,120,Headphones,Electronics,1,50000,1000.0,West,Net Banking,2025-06-27
+1735,285,Mouse,Accessories,1,12000,200.0,North,Cash,2025-10-25
+1736,246,Monitor,Electronics,5,2000,0.0,West,Cash,2025-12-24
+1737,147,Monitor,Accessories,3,20000,0.0,South,Cash,2025-12-25
+1738,149,Mobile,Accessories,3,12000,200.0,West,Card,2025-05-26
+1739,114,Keyboard,Electronics,1,1500,200.0,East,Cash,2025-03-15
+1740,243,Mobile,Electronics,5,20000,200.0,North,UPI,2025-04-18
+1741,259,Monitor,Electronics,3,12000,0.0,North,Cash,2025-05-02
+1742,101,Mouse,Electronics,3,500,1000.0,West,Net Banking,2025-01-17
+1743,217,Laptop,Electronics,3,12000,200.0,South,Cash,2025-07-15
+1744,154,Laptop,Electronics,5,500,100.0,East,Card,2025-11-23
+1745,218,Mouse,Accessories,5,50000,200.0,North,Card,2025-11-14
+1746,103,Monitor,Accessories,1,2000,500.0,North,UPI,2025-10-24
+1747,244,Tablet,Accessories,4,20000,200.0,South,Card,2025-09-09
+1748,285,Laptop,Electronics,3,20000,0.0,South,Cash,2025-04-29
+1749,112,Tablet,Accessories,4,15000,200.0,East,Net Banking,2025-06-11
+1750,174,Laptop,Accessories,5,15000,500.0,West,Card,2025-07-17
+1751,116,Laptop,Accessories,5,2000,100.0,South,UPI,2025-02-14
+1752,300,Keyboard,Accessories,5,15000,1000.0,West,Cash,2025-11-10
+1753,202,Keyboard,Accessories,4,20000,200.0,East,UPI,2025-06-28
+1754,252,Headphones,Electronics,5,12000,500.0,West,Card,2025-02-13
+1755,256,Mobile,Electronics,1,50000,500.0,North,Card,2025-09-28
+1756,217,Mouse,Accessories,5,50000,100.0,West,UPI,2025-03-19
+1757,108,Mouse,Accessories,2,2000,0.0,East,Cash,2025-11-22
+1758,222,Mouse,Accessories,4,15000,200.0,East,Card,2025-06-27
+1759,192,Headphones,Electronics,2,12000,500.0,East,Net Banking,2025-12-23
+1760,264,Keyboard,Electronics,5,50000,100.0,West,Card,2025-01-03
+1761,190,Monitor,Accessories,1,50000,1000.0,North,Cash,2025-08-02
+1762,236,Tablet,Electronics,3,1500,500.0,South,Card,2025-12-08
+1763,286,Tablet,Electronics,5,1500,100.0,North,UPI,2025-03-15
+1764,160,Monitor,Accessories,1,20000,0.0,West,Card,2025-02-20
+1765,278,Headphones,Electronics,4,50000,0.0,West,Card,2025-03-08
+1766,128,Monitor,Electronics,2,2000,500.0,South,Cash,2025-11-28
+1767,201,Mouse,Accessories,2,500,500.0,West,UPI,2025-04-03
+1768,141,Mobile,Electronics,2,500,200.0,East,Cash,2025-06-25
+1769,292,Laptop,Electronics,4,12000,100.0,East,Card,2025-05-25
+1770,255,Tablet,Accessories,1,50000,500.0,East,Net Banking,2025-01-07
+1771,291,Keyboard,Electronics,4,50000,200.0,East,Card,2025-09-26
+1772,245,Keyboard,Electronics,2,20000,200.0,East,Cash,2025-11-18
+1773,261,Headphones,Accessories,5,50000,500.0,West,Net Banking,2025-01-04
+1774,257,Keyboard,Accessories,3,2000,0.0,South,Cash,2025-05-18
+1775,241,Mouse,Accessories,4,1500,100.0,South,Cash,2025-08-19
+1776,146,Tablet,Electronics,4,50000,100.0,East,UPI,2025-03-29
+1777,135,Monitor,Accessories,1,50000,0.0,West,Net Banking,2025-01-17
+1778,234,Mouse,Electronics,1,20000,500.0,North,Card,2025-02-21
+1779,182,Headphones,Accessories,4,15000,100.0,North,Cash,2025-05-14
+1780,215,Mouse,Electronics,2,20000,500.0,West,Card,2025-07-30
+1781,297,Monitor,Accessories,3,20000,500.0,East,UPI,2025-11-21
+1782,147,Mobile,Accessories,1,2000,200.0,South,UPI,2025-08-07
+1783,253,Headphones,Accessories,2,12000,0.0,West,Net Banking,2025-07-24
+1784,294,Mobile,Accessories,5,50000,500.0,North,UPI,2025-07-30
+1785,110,Laptop,Electronics,1,20000,1000.0,North,UPI,2025-10-04
+1786,156,Mobile,Accessories,2,20000,0.0,North,Card,2025-01-24
+1787,130,Laptop,Accessories,2,15000,100.0,East,UPI,2025-01-04
+1788,209,Laptop,Electronics,3,20000,200.0,North,UPI,2025-06-01
+1789,105,Mobile,Accessories,3,500,100.0,West,Cash,2025-09-16
+1790,219,Headphones,Electronics,5,12000,100.0,West,UPI,2025-11-20
+1791,133,Monitor,Accessories,2,50000,0.0,North,Cash,2025-12-23
+1792,218,Mouse,Accessories,2,50000,100.0,West,UPI,2025-06-17
+1793,165,Mouse,Accessories,3,15000,500.0,North,UPI,2025-06-25
+1794,246,Monitor,Electronics,1,2000,100.0,North,Net Banking,2025-11-06
+1795,277,Tablet,Accessories,1,50000,200.0,South,Net Banking,2025-10-18
+1796,111,Tablet,Accessories,4,500,200.0,East,Cash,2025-02-25
+1797,185,Laptop,Accessories,3,50000,1000.0,East,UPI,2025-04-18
+1798,126,Laptop,Electronics,4,500,200.0,South,Card,2025-10-23
+1799,163,Headphones,Electronics,3,12000,100.0,South,Net Banking,2025-11-20
+1800,186,Keyboard,Accessories,5,12000,200.0,East,Card,2025-10-29
+1801,159,Mobile,Electronics,2,1500,0.0,North,Net Banking,2025-11-30
+1802,127,Laptop,Accessories,5,1500,200.0,North,Net Banking,2025-05-21
+1803,277,Mouse,Accessories,3,500,500.0,East,UPI,2025-06-04
+1804,261,Headphones,Accessories,2,2000,0.0,North,Net Banking,2025-09-19
+1805,198,Mobile,Accessories,1,50000,1000.0,South,Card,2025-09-30
+1806,205,Headphones,Accessories,1,20000,500.0,North,Net Banking,2025-08-20
+1807,199,Mobile,Accessories,4,50000,100.0,North,Cash,2025-08-29
+1808,229,Mobile,Accessories,3,1500,100.0,West,UPI,2025-12-21
+1809,249,Monitor,Electronics,3,20000,100.0,West,UPI,2025-12-03
+1810,155,Laptop,Electronics,1,500,500.0,West,Cash,2025-09-15
+1811,106,Headphones,Electronics,5,20000,500.0,North,Cash,2025-09-06
+1812,297,Headphones,Electronics,2,50000,500.0,East,Cash,2025-03-18
+1813,195,Monitor,Electronics,5,50000,0.0,South,Net Banking,2025-06-29
+1814,233,Mouse,Electronics,5,2000,0.0,North,UPI,2025-03-07
+1815,202,Mouse,Electronics,1,15000,100.0,East,Cash,2025-11-04
+1816,103,Tablet,Accessories,1,20000,200.0,North,Net Banking,2025-12-14
+1817,281,Laptop,Accessories,1,1500,100.0,South,Cash,2025-06-20
+1818,123,Laptop,Accessories,4,1500,1000.0,North,Card,2025-01-22
+1819,153,Keyboard,Accessories,5,15000,0.0,South,Card,2025-04-17
+1820,265,Monitor,Electronics,3,50000,500.0,North,UPI,2025-11-19
+1821,183,Mouse,Electronics,2,2000,0.0,South,Net Banking,2025-08-15
+1822,245,Mobile,Accessories,4,2000,500.0,North,Card,2025-08-04
+1823,185,Headphones,Accessories,3,1500,1000.0,South,Card,2025-03-10
+1824,178,Laptop,Electronics,5,2000,1000.0,West,Net Banking,2025-03-25
+1825,210,Headphones,Accessories,1,12000,0.0,North,Cash,2025-04-13
+1826,101,Headphones,Accessories,5,15000,500.0,North,Net Banking,2025-02-08
+1827,151,Keyboard,Accessories,2,50000,1000.0,East,Cash,2025-01-13
+1828,273,Mouse,Accessories,4,12000,100.0,East,Card,2025-10-24
+1829,104,Laptop,Electronics,4,15000,100.0,South,Card,2025-11-09
+1830,290,Headphones,Accessories,2,500,500.0,North,Card,2025-06-30
+1831,293,Laptop,Accessories,3,20000,0.0,South,UPI,2025-09-25
+1832,213,Mobile,Electronics,3,1500,1000.0,West,UPI,2025-01-13
+1833,132,Keyboard,Electronics,4,2000,0.0,East,UPI,2025-04-30
+1834,134,Mobile,Accessories,4,500,100.0,South,Net Banking,2025-12-19
+1835,192,Laptop,Electronics,1,2000,1000.0,South,Card,2025-02-26
+1836,195,Tablet,Accessories,3,12000,0.0,East,Card,2025-02-09
+1837,172,Laptop,Accessories,2,50000,200.0,North,Net Banking,2025-12-02
+1838,139,Mouse,Electronics,3,50000,500.0,South,UPI,2025-05-08
+1839,254,Headphones,Accessories,1,50000,500.0,East,Net Banking,2025-06-22
+1840,262,Headphones,Accessories,4,2000,200.0,North,UPI,2025-02-04
+1841,282,Mobile,Accessories,4,500,100.0,West,Card,2025-09-16
+1842,218,Keyboard,Accessories,1,50000,1000.0,East,Cash,2025-01-05
+1843,103,Tablet,Electronics,2,500,500.0,South,UPI,2025-08-06
+1844,223,Monitor,Electronics,4,2000,200.0,West,Card,2025-01-11
+1845,150,Headphones,Accessories,5,12000,200.0,North,Card,2025-11-23
+1846,112,Mouse,Electronics,4,500,100.0,North,Cash,2025-04-27
+1847,293,Mobile,Accessories,5,12000,100.0,East,Card,2025-07-03
+1848,154,Mobile,Accessories,1,2000,0.0,East,Card,2025-12-28
+1849,233,Monitor,Accessories,1,2000,500.0,East,UPI,2025-04-26
+1850,157,Mouse,Accessories,4,1500,0.0,North,UPI,2025-06-11
+1851,245,Keyboard,Accessories,3,2000,200.0,West,Cash,2025-03-08
+1852,212,Mouse,Electronics,5,2000,1000.0,North,Cash,2025-07-19
+1853,147,Keyboard,Accessories,2,15000,1000.0,South,Card,2025-01-31
+1854,251,Mouse,Electronics,4,50000,100.0,North,UPI,2025-03-16
+1855,185,Mouse,Electronics,2,1500,1000.0,South,Cash,2025-08-25
+1856,242,Laptop,Accessories,4,20000,1000.0,West,Cash,2025-11-23
+1857,166,Mobile,Accessories,3,1500,1000.0,East,Net Banking,2025-03-07
+1858,175,Mouse,Accessories,3,1500,200.0,East,Cash,2025-03-11
+1859,279,Monitor,Accessories,3,20000,1000.0,North,Card,2025-10-24
+1860,203,Mouse,Accessories,3,15000,1000.0,East,UPI,2025-01-20
+1861,266,Headphones,Electronics,1,12000,1000.0,West,Cash,2025-08-14
+1862,292,Mobile,Accessories,1,2000,0.0,East,Net Banking,2025-07-18
+1863,138,Headphones,Accessories,5,50000,200.0,North,UPI,2025-02-08
+1864,150,Mobile,Electronics,2,500,100.0,West,Cash,2025-05-25
+1865,198,Headphones,Electronics,4,20000,0.0,South,Net Banking,2025-02-14
+1866,182,Mouse,Accessories,4,12000,500.0,North,Cash,2025-11-22
+1867,130,Mouse,Electronics,1,20000,200.0,South,UPI,2025-04-01
+1868,179,Laptop,Accessories,4,2000,200.0,West,UPI,2025-08-26
+1869,191,Monitor,Electronics,1,15000,500.0,North,UPI,2025-03-11
+1870,279,Headphones,Electronics,5,20000,500.0,North,Card,2025-06-15
+1871,291,Keyboard,Accessories,2,2000,500.0,West,Cash,2025-05-10
+1872,152,Laptop,Electronics,5,2000,100.0,East,Card,2025-08-02
+1873,266,Headphones,Electronics,3,15000,1000.0,North,UPI,2025-12-06
+1874,179,Headphones,Electronics,3,1500,200.0,North,Net Banking,2025-03-30
+1875,130,Laptop,Electronics,3,1500,1000.0,South,Cash,2025-12-01
+1876,206,Mouse,Electronics,5,50000,1000.0,East,Card,2025-09-09
+1877,151,Headphones,Electronics,4,50000,500.0,South,Cash,2025-12-15
+1878,181,Mouse,Accessories,2,1500,100.0,South,Net Banking,2025-03-13
+1879,233,Laptop,Accessories,3,12000,0.0,East,Card,2025-06-14
+1880,129,Mouse,Electronics,3,500,100.0,East,UPI,2025-02-18
+1881,232,Mobile,Accessories,3,2000,1000.0,West,Card,2025-02-21
+1882,238,Keyboard,Accessories,2,500,100.0,East,Cash,2025-10-16
+1883,284,Tablet,Accessories,3,2000,500.0,North,Cash,2025-10-05
+1884,245,Headphones,Electronics,2,1500,0.0,East,Cash,2025-04-24
+1885,174,Monitor,Accessories,3,50000,500.0,West,Cash,2025-08-27
+1886,117,Keyboard,Electronics,5,12000,0.0,West,UPI,2025-05-13
+1887,184,Tablet,Accessories,5,50000,1000.0,West,Card,2025-10-01
+1888,169,Mouse,Electronics,2,500,0.0,East,UPI,2025-06-15
+1889,134,Headphones,Electronics,5,50000,0.0,East,UPI,2025-10-20
+1890,106,Mouse,Accessories,2,1500,0.0,South,UPI,2025-08-31
+1891,153,Mobile,Accessories,5,12000,100.0,South,Cash,2025-11-16
+1892,294,Laptop,Electronics,5,500,100.0,North,Cash,2025-05-18
+1893,226,Headphones,Accessories,2,12000,1000.0,South,Cash,2025-03-20
+1894,143,Tablet,Accessories,4,2000,0.0,North,Card,2025-06-19
+1895,215,Tablet,Accessories,5,50000,200.0,West,Net Banking,2025-05-03
+1896,211,Mobile,Electronics,3,12000,1000.0,South,Cash,2025-06-25
+1897,251,Mobile,Electronics,4,15000,0.0,East,Card,2025-10-27
+1898,283,Headphones,Accessories,2,50000,0.0,South,Cash,2025-03-23
+1899,180,Mouse,Accessories,4,2000,100.0,North,Cash,2025-03-28
+1900,195,Monitor,Accessories,1,12000,1000.0,South,UPI,2025-08-13
+1901,218,Tablet,Electronics,1,500,0.0,West,UPI,2025-01-16
+1902,244,Tablet,Electronics,5,2000,0.0,East,UPI,2025-11-06
+1903,108,Mobile,Accessories,5,15000,1000.0,North,Card,2025-12-24
+1904,232,Keyboard,Accessories,3,12000,200.0,East,Net Banking,2025-06-12
+1905,204,Mobile,Accessories,4,20000,1000.0,East,Net Banking,2025-04-08
+1906,232,Monitor,Accessories,1,20000,1000.0,North,Card,2025-06-05
+1907,284,Mouse,Accessories,5,1500,200.0,East,Cash,2025-01-02
+1908,125,Mouse,Accessories,4,50000,1000.0,East,Card,2025-12-16
+1909,295,Keyboard,Electronics,5,500,0.0,South,Cash,2025-06-18
+1910,196,Tablet,Accessories,5,1500,1000.0,East,Card,2025-11-11
+1911,295,Mobile,Electronics,1,12000,200.0,East,Card,2025-11-21
+1912,255,Mouse,Accessories,1,20000,500.0,East,Card,2025-04-02
+1913,193,Monitor,Accessories,5,20000,1000.0,East,Net Banking,2025-06-30
+1914,260,Headphones,Electronics,2,20000,100.0,North,UPI,2025-08-19
+1915,278,Laptop,Electronics,5,12000,0.0,West,Card,2025-10-28
+1916,161,Laptop,Electronics,5,20000,0.0,South,Net Banking,2025-05-28
+1917,222,Laptop,Electronics,3,2000,100.0,East,UPI,2025-10-07
+1918,151,Tablet,Accessories,3,12000,100.0,East,UPI,2025-07-08
+1919,247,Mobile,Electronics,3,500,1000.0,North,Card,2025-12-13
+1920,121,Keyboard,Accessories,2,1500,100.0,West,Cash,2025-12-16
+1921,105,Mouse,Electronics,2,500,500.0,East,Cash,2025-11-10
+1922,192,Headphones,Accessories,5,15000,200.0,North,Cash,2025-05-08
+1923,270,Monitor,Accessories,3,20000,100.0,South,Card,2025-01-07
+1924,161,Headphones,Accessories,2,15000,100.0,South,Cash,2025-02-16
+1925,122,Monitor,Accessories,1,50000,500.0,East,Net Banking,2025-02-22
+1926,249,Tablet,Accessories,5,50000,0.0,East,Net Banking,2025-07-06
+1927,170,Mobile,Accessories,4,15000,0.0,West,Net Banking,2025-02-07
+1928,101,Laptop,Electronics,5,12000,1000.0,West,Net Banking,2025-08-14
+1929,233,Mobile,Accessories,4,500,500.0,East,UPI,2025-02-22
+1930,112,Tablet,Electronics,3,15000,200.0,North,Net Banking,2025-08-12
+1931,190,Keyboard,Electronics,4,50000,200.0,West,Cash,2025-06-03
+1932,146,Keyboard,Accessories,3,15000,500.0,East,Card,2025-02-17
+1933,134,Tablet,Electronics,1,12000,200.0,West,Cash,2025-12-17
+1934,277,Monitor,Accessories,4,15000,0.0,East,Net Banking,2025-05-27
+1935,178,Mouse,Electronics,5,500,200.0,South,UPI,2025-03-05
+1936,145,Mouse,Accessories,3,1500,200.0,East,Net Banking,2025-12-15
+1937,255,Monitor,Electronics,5,12000,500.0,South,Card,2025-07-01
+1938,173,Keyboard,Accessories,2,50000,500.0,West,Cash,2025-05-05
+1939,126,Keyboard,Accessories,3,500,200.0,East,Card,2025-06-28
+1940,147,Keyboard,Accessories,4,15000,100.0,West,Card,2025-02-08
+1941,221,Mobile,Accessories,3,15000,500.0,South,Card,2025-09-17
+1942,156,Keyboard,Electronics,5,1500,1000.0,East,Cash,2025-01-03
+1943,194,Headphones,Accessories,1,50000,1000.0,West,Net Banking,2025-03-05
+1944,207,Laptop,Electronics,3,50000,0.0,South,Card,2025-01-29
+1945,163,Keyboard,Electronics,4,2000,200.0,West,Cash,2025-01-11
+1946,148,Monitor,Electronics,2,50000,100.0,North,UPI,2025-04-07
+1947,161,Laptop,Accessories,1,1500,0.0,South,Cash,2025-12-24
+1948,181,Mobile,Electronics,2,20000,200.0,South,UPI,2025-07-22
+1949,126,Monitor,Electronics,3,2000,500.0,South,Cash,2025-01-21
+1950,136,Laptop,Electronics,5,2000,1000.0,East,Net Banking,2025-02-08
+1951,101,Monitor,Accessories,5,15000,100.0,East,Card,2025-08-11
+1952,108,Mobile,Accessories,4,15000,1000.0,East,Net Banking,2025-04-12
+1953,213,Headphones,Electronics,5,50000,500.0,North,Cash,2025-02-15
+1954,199,Mobile,Accessories,1,2000,200.0,North,Card,2025-03-07
+1955,280,Mobile,Accessories,5,15000,500.0,South,UPI,2025-04-01
+1956,147,Monitor,Electronics,4,1500,500.0,North,Cash,2025-06-13
+1957,227,Tablet,Electronics,3,15000,1000.0,West,Card,2025-04-21
+1958,156,Mouse,Accessories,3,12000,100.0,South,UPI,2025-12-04
+1959,114,Keyboard,Electronics,5,12000,500.0,South,UPI,2025-05-03
+1960,128,Keyboard,Accessories,2,15000,1000.0,West,Net Banking,2025-07-12
+1961,178,Headphones,Accessories,3,2000,100.0,South,Cash,2025-04-09
+1962,230,Headphones,Accessories,5,20000,200.0,North,UPI,2025-10-18
+1963,209,Keyboard,Accessories,4,20000,200.0,East,Card,2025-06-08
+1964,254,Mouse,Accessories,5,2000,0.0,West,UPI,2025-04-13
+1965,114,Keyboard,Accessories,3,500,1000.0,North,UPI,2025-10-08
+1966,287,Tablet,Electronics,4,20000,100.0,West,Net Banking,2025-02-12
+1967,156,Mouse,Electronics,5,12000,500.0,West,Net Banking,2025-03-25
+1968,215,Headphones,Accessories,1,1500,200.0,South,Card,2025-07-10
+1969,107,Laptop,Accessories,4,2000,100.0,South,Net Banking,2025-02-20
+1970,103,Monitor,Accessories,1,50000,1000.0,North,UPI,2025-07-29
+1971,211,Tablet,Electronics,2,12000,0.0,West,UPI,2025-05-06
+1972,251,Tablet,Accessories,4,1500,200.0,South,Net Banking,2025-03-10
+1973,207,Headphones,Electronics,1,1500,100.0,South,UPI,2025-09-22
+1974,118,Headphones,Accessories,3,2000,100.0,West,UPI,2025-09-15
+1975,138,Mobile,Accessories,3,1500,100.0,North,Card,2025-07-07
+1976,215,Tablet,Electronics,2,2000,1000.0,North,Net Banking,2025-08-18
+1977,115,Mobile,Electronics,4,20000,1000.0,West,UPI,2025-07-08
+1978,292,Mobile,Accessories,4,15000,1000.0,North,Net Banking,2025-01-10
+1979,219,Monitor,Accessories,4,12000,500.0,South,Card,2025-04-24
+1980,128,Mobile,Accessories,2,500,100.0,West,Net Banking,2025-03-17
+1981,139,Mouse,Electronics,4,15000,200.0,South,UPI,2025-06-13
+1982,285,Keyboard,Electronics,3,12000,1000.0,East,Net Banking,2025-03-26
+1983,117,Laptop,Electronics,1,2000,1000.0,East,UPI,2025-02-18
+1984,186,Headphones,Electronics,3,12000,100.0,North,UPI,2025-11-22
+1985,226,Mouse,Electronics,3,20000,1000.0,East,UPI,2025-06-26
+1986,144,Laptop,Electronics,1,2000,500.0,South,Card,2025-08-06
+1987,125,Tablet,Accessories,3,15000,500.0,East,Net Banking,2025-07-08
+1988,245,Tablet,Accessories,2,50000,1000.0,South,Card,2025-12-12
+1989,113,Tablet,Electronics,1,50000,100.0,North,Net Banking,2025-08-18
+1990,125,Mouse,Accessories,3,12000,100.0,North,Card,2025-09-12
+1991,168,Mouse,Accessories,5,50000,100.0,South,Cash,2025-08-24
+1992,238,Headphones,Electronics,3,2000,0.0,East,UPI,2025-01-26
+1993,167,Keyboard,Accessories,2,1500,1000.0,North,UPI,2025-03-13
+1994,209,Mobile,Electronics,4,2000,100.0,West,Card,2025-09-18
+1995,246,Tablet,Electronics,3,1500,500.0,North,Cash,2025-09-11
+1996,211,Monitor,Accessories,4,15000,200.0,East,UPI,2025-09-28
+1997,211,Keyboard,Electronics,5,500,200.0,West,Net Banking,2025-05-03
+1998,134,Monitor,Electronics,3,1500,100.0,East,Card,2025-05-24
+1999,211,Headphones,Electronics,1,50000,200.0,South,UPI,2025-09-14
+2000,108,Headphones,Electronics,4,2000,200.0,West,UPI,2025-05-24
+1001,203,Laptop,Electronics,1,500,100.0,South,Cash,2025-10-01
+1002,280,Keyboard,Electronics,3,50000,0.0,West,Net Banking,2025-02-11
+1003,193,Headphones,Accessories,5,50000,100.0,West,Cash,2025-07-31
+1004,115,Mobile,Accessories,1,50000,1000.0,East,Net Banking,2025-04-11
+1005,207,Laptop,Accessories,4,50000,200.0,West,Cash,2025-02-14
